@@ -5,6 +5,7 @@ The Toolkit can only have **7** slots that can be taken up with the **first and 
 
 The **7** slots of your Toolkit are data-driven, meaning custom extensions can add upon the existing content for uses such as _compatibility_.
 
+To change pages is by putting the trial key(s) in your offhand that is given to you.
 ## Tools
 
 ### Menu
